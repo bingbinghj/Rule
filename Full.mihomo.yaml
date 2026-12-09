@@ -26,12 +26,12 @@ proxy-groups:
     type: "select"
     include-all-proxies: true
     empty-fallback: "DIRECT"
-    exclude-filter: "(澳门|澳門|🇲🇴|[Mm][Aa][Cc][Aa][OoUu]|(^|[^A-Za-z])[Mm][Oo]([^A-Za-z]|$))"
+    exclude-filter: "(澳门|澳門|🇲🇴|[Mm][Aa][Cc][Aa][OoUu]|MO|(^|[^A-Za-z])[Mm][Oo]([^A-Za-z]|$))"
   - name: "♻️ 智能测速"
     type: "url-test"
     include-all-proxies: true
     empty-fallback: "DIRECT"
-    exclude-filter: "(澳门|澳門|🇲🇴|[Mm][Aa][Cc][Aa][OoUu]|(^|[^A-Za-z])[Mm][Oo]([^A-Za-z]|$))"
+    exclude-filter: "(澳门|澳門|🇲🇴|[Mm][Aa][Cc][Aa][OoUu]|MO|(^|[^A-Za-z])[Mm][Oo]([^A-Za-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
@@ -384,7 +384,7 @@ proxy-groups:
     type: "url-test"
     include-all-proxies: true
     empty-fallback: "DIRECT"
-    filter: "(德国|德國|法兰克福|法蘭克福|柏林|慕尼黑|🇩🇪|[Gg][Ee][Rr][Mm][Aa][Nn][Yy]?|(^|[^A-Za-z])[Dd][Ee]([^A-Za-z]|$))"
+    filter: "(德国|德國|法兰克福|法蘭克福|柏林|慕尼黑|🇩🇪|[Gg][Ee][Rr][Mm][Aa][Nn][Yy]?|DE|(^|[^A-Za-z])[Dd][Ee]([^A-Za-z]|$))"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
@@ -407,7 +407,7 @@ proxy-groups:
     type: "select"
     include-all-proxies: true
     empty-fallback: "DIRECT"
-    filter: "(澳门|澳門|🇲🇴|[Mm][Aa][Cc][Aa][OoUu]|(^|[^A-Za-z])[Mm][Oo]([^A-Za-z]|$))"
+    filter: "(澳门|澳門|🇲🇴|[Mm][Aa][Cc][Aa][OoUu]|MO|(^|[^A-Za-z])[Mm][Oo]([^A-Za-z]|$))"
   - name: "♻️ 油管全测速"
     type: "url-test"
     include-all-proxies: true
