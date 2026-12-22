@@ -5,6 +5,10 @@
 DOMAIN-SUFFIX,time.windows.com
 DOMAIN-SUFFIX,lanzov.com
 DOMAIN-SUFFIX,hao123.com
+# Play 第二跳：中文语言环境的会话被分到国内 CDN 边缘池（rr*---sn-*.xn--ngstr-lra8j.com，
+# CNAME 固定解析到运营商边缘）；海外 VPS 出口直连这些边缘的 443 会静默无响应，境内线路即时可达。
+# 让该后缀族直连出境；第一跳 redirector 仍走代理。2026-12-23 实测验证（full_005 先于 full_015 🍀 Google）。
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
