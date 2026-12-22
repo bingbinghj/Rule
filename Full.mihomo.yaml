@@ -778,6 +778,11 @@ rule-providers:
     interval: 86400
     proxy: "🚀 节点选择"
 rules:
+  # Play 第二跳（2026-12-23 实测验证）：中文语言环境的会话会被分配到国内 CDN 边缘池，
+  # rr*---sn-*.xn--ngstr-lra8j.com 的 CNAME 固定解析到运营商边缘；海外 VPS 直连这些边缘
+  # 的 443 端口会静默无响应，而境内线路即时应答。让该后缀族从境内直连出境，第一跳
+  # redirector 仍按谷歌规则集走代理。必须保持在所有 RULE-SET（尤其 full_015 🍀 Google）之前。
+  - "DOMAIN-SUFFIX,xn--ngstr-lra8j.com,DIRECT"
   - "RULE-SET,full_001,🎯 全球直连"
   - "RULE-SET,full_002,🎯 全球直连"
   - "RULE-SET,full_003,🎯 全球直连"
